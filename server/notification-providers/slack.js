@@ -47,7 +47,7 @@ class Slack extends NotificationProvider {
 
         }
 
-        const address = this.extractAddress(monitorJSON);
+        const address = this.extractAdress(monitorJSON);
         if (address) {
             actions.push({
                 "type": "button",
